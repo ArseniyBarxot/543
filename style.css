@@ -1,0 +1,384 @@
+body{
+    background: #000000;
+    font-family: "Rubik Mono One", monospace;
+    margin: 0;
+    padding: 0;
+    
+    
+    
+    
+    
+    
+    background: radial-gradient(circle, rgba(0, 0, 0, 1) 0%, rgba(66, 0, 0, 1) 50%, rgba(0, 0, 0, 1) 100%);
+}
+
+
+video{
+    width: 250px;
+    height: 250px;
+    margin-top: 27px;
+    margin-left: 50px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    transition: all 0.5s ease; 
+}
+
+video:hover{
+    box-shadow: 0 0 40px rgba(255, 0, 0, 1);
+    transform: scale(1.03);
+}
+
+
+
+.container {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    font-size: 20px;
+    color:rgb(101, 5, 5);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    border-radius: 50px;
+}
+
+.container h1{
+    font-size: 40px;
+    color:rgb(106, 0, 0);
+    margin-left: 50px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.underline {
+    text-decoration: underline;
+    text-decoration-color: rgb(255, 0, 0);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+.container pre{
+    font-family: "Rubik Mono One", monospace;
+    font-size: 15px;
+    color:rgb(106, 0, 0);
+    margin-left: 50px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.container text{
+    flex-direction: column;
+    display: flex;
+    gap: 10px;
+    box-shadow: none;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+
+
+
+
+.card1{
+    width: 450px;
+    height: 370px;
+    background: #ff0000;
+    background: radial-gradient(circle, rgba(255, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 100%, rgba(0, 0, 0, 1) 0%);
+    border-radius: 20px;
+    margin-top: 50px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    margin-left: 50px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    align-items: center;
+    text-align: center;
+    color: rgba(0, 0, 0, 1);
+    justify-content: center;
+    transition: all 0.5s ease;
+}
+
+.card1:hover{
+    box-shadow: 0 0 40px rgb(80, 0, 0);
+    transform: scale(1.03);
+}
+
+
+
+
+.card1 pre{
+        text-align: left;
+        font-family:"Rubik Mono One", monospace;
+        font-size: 13px;
+        align-items: left;
+        justify-content: left;
+        margin-left: 20px;
+        text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+.card1 h2{
+    font-size: 25px;
+    color: rgb(255, 0, 0);
+    margin-top: 130px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+
+}
+
+.card1 h3{
+    font-size: 25px;
+    color: rgb(255, 0, 0);
+    margin-top: 60px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+
+}
+
+.card1 h1{
+    font-size: 25px;
+    color: rgb(255, 0, 0);
+    margin-top: -1px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+
+}
+
+
+.container2{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    margin-right: 50px;
+    justify-content: center;
+    animation: slideFromBottom 0.8s ease forwards;
+}
+
+
+.container3{
+    display: flex;
+    gap:8px;
+    margin-top: 100px;
+    margin-right: 70px;
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 0.9s ease;
+    justify-content: space-around;
+    
+}
+
+.container3.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+.container3 pre{
+    font-family: "Rubik Mono One", monospace;
+    font-size: 25px;
+    color:rgb(106, 0, 0);
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    padding: 0;
+}
+
+.container3 h1{
+    font-size: 40px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.container3 img{
+    transition: all 0.5s ease;
+}
+
+.container3 img:hover{
+    transform: scale(1.03);
+}
+
+
+.container4{
+    justify-content: space-around;
+     display: flex;
+     text-align: right;
+     align-items: center;
+     margin-top: 100px;
+    color: rgb(255, 0, 0);
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: all 0.9s ease;
+
+}
+
+.container4.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.container4 img{
+    width: 400px;
+    height:600px;
+    transition: all 0.5s ease; 
+}
+
+.container4 img:hover{
+    transform: scale(1.03);
+}
+
+.container4 h1{
+    font-size: 40px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+    color:black;
+}
+
+.container4 pre{
+    font-family: "Rubik Mono One", monospace;
+    font-size: 25px;
+    color:rgb(106, 0, 0);
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    padding: 0;
+}
+
+.container5{
+    text-align: left;
+    align-items: left;
+    margin-top: 100px;
+    justify-content: left;
+    color:red;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    border-radius: 50px;
+    opacity: 0;
+   transform: translateY(100px);
+   transition: all 0.7s ease;
+}
+
+.container5.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.container6 video{
+    border-radius: 0 !important;
+    
+}
+
+.container5 h1{
+    margin-left: 70px;
+    padding-top: 50px;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+    font-size: 50px;
+}
+
+.iur{
+    color:#ff0000;
+    text-shadow: 10px 10px 10px rgb(53, 0, 0);
+}
+
+.container6 {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    font-size: 20px;
+    color:rgb(101, 5, 5);
+}
+
+.container6 img{
+    width: 300px;
+    height: 300px;
+    margin-left: 400px;
+    transition: all 0.5s ease;
+}
+
+
+.container6 img:hover{
+    transform: scale(1.03);
+}
+
+.container6 h1{
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    top: 25px;
+    left:20px;
+    text-decoration: none;
+    color:black;
+    text-shadow: 10px 10px 10px rgb(75, 0, 0);
+
+}
+
+.container6 a {
+    text-decoration:  none;
+}
+
+
+
+.contlinck{
+    flex-direction: column;
+    gap:20px;
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 0.9s ease;
+}
+
+.contlinck.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.contlinck h3{
+    
+    color:red;
+    font-size: 25px;
+}
+
+.contlinck h4{
+    
+    color:red;
+    font-size: 25px;
+    margin-left: 120px;
+}
+
+.contlinck h1{
+    margin-left: 90px;
+    color:red;
+}
+
+.contlinck video{
+    width: 300px;
+    height: 300px;
+    border-radius:  0 !important;
+    box-shadow: none;
+    margin-left: 1px;
+    margin-top: 100px;
+}
+
+
+.vfnvje{
+    display: flex;
+    gap:100px;
+}
+
+
+
+h5{
+    font-size: 45px;
+    text-align: right;
+    position: relative;
+    left: -115px;
+    top:50px;
+    color:rgb(255, 0, 0);
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes slideFromBottom {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
